@@ -1,0 +1,25 @@
+# virtual environment
+venv/
+.venv/
+env/
+
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# environment variables (never commit real keys)
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

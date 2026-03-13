@@ -12,7 +12,7 @@ A command-line trading bot that places orders on Binance Futures Testnet (USDT-M
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/binance-futures-trading-bot.git
+   git clone https://github.com/harshilnayi/binance-futures-trading-bot.git
    cd binance-futures-trading-bot
    ```
 
